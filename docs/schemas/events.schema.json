@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AgentEvent",
+  "type": "object",
+  "properties": {
+    "ts": {"type": "string"},
+    "event": {"type": "string"},
+    "id": {"type": "string"},
+    "action": {"type": "string"},
+    "ok": {"type": "boolean"},
+    "ms": {"type": "number"},
+    "error": {"type": "object"}
+  },
+  "required": ["ts","event"]
+}

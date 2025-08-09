@@ -1,0 +1,8 @@
+{
+  "parallelism": { "maxReadOps": 8, "maxSearchOps": 8 },
+  "timeouts": { "defaultMs": 30000, "maxMs": 600000 },
+  "verification": { "runBuild": true, "runTests": true, "buildCmd": "npm run build", "testCmd": "npm test -s" },
+  "vcs": { "allowPush": false, "requireHeredoc": true, "branch": "feature/agent" },
+  "safety": { "denyShell": ["watch", "tail -f", "npm run dev", "&"], "denyRawCommands": ["grep", "find", "cat", "ls"], "workspaceRoot": "." },
+  "output": { "statusUpdates": true, "summaries": true, "codeCitations": true }
+}

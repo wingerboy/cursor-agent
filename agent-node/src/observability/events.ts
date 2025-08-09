@@ -1,0 +1,2 @@
+export type EventName = 'plan_started'|'plan_finished'|'verification_started'|'verification_finished';
+export class EventBus { private m = new Map<EventName, Set<(p:any)=>void>>(); on(n: EventName, h:(p:any)=>void){ if(!this.m.has(n)) this.m.set(n,new Set()); this.m.get(n)!.add(h);} emit(n:EventName,p:any){ this.m.get(n)?.forEach(f=>{ try{ f(p);}catch{} }); } }

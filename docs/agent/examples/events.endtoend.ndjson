@@ -1,0 +1,14 @@
+{"ts":"2025-08-09T12:00:00Z","event":"plan_started","id":"t1"}
+{"ts":"2025-08-09T12:00:00Z","event":"step_started","id":"q1","action":"grep"}
+{"ts":"2025-08-09T12:00:00Z","event":"step_finished","id":"q1","action":"grep","ok":true,"ms":80}
+{"ts":"2025-08-09T12:00:00Z","event":"step_started","id":"r1","action":"read"}
+{"ts":"2025-08-09T12:00:00Z","event":"step_finished","id":"r1","action":"read","ok":true,"ms":20}
+{"ts":"2025-08-09T12:00:01Z","event":"step_started","id":"e1","action":"applyPatch"}
+{"ts":"2025-08-09T12:00:01Z","event":"step_failed","id":"e1","action":"applyPatch","ok":false,"ms":30,"error":{"type":"ToolExecutionError","message":"anchor not found"}}
+{"ts":"2025-08-09T12:00:01Z","event":"step_started","id":"fr1","action":"read"}
+{"ts":"2025-08-09T12:00:01Z","event":"step_finished","id":"fr1","action":"read","ok":true,"ms":18}
+{"ts":"2025-08-09T12:00:02Z","event":"step_started","id":"fe1","action":"edit"}
+{"ts":"2025-08-09T12:00:02Z","event":"step_finished","id":"fe1","action":"edit","ok":true,"ms":25}
+{"ts":"2025-08-09T12:00:02Z","event":"verification_started"}
+{"ts":"2025-08-09T12:00:07Z","event":"verification_finished","ok":true,"ms":5000}
+{"ts":"2025-08-09T12:00:07Z","event":"commit_created","hash":"def456"}

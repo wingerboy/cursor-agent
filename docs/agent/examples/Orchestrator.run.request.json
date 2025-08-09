@@ -1,0 +1,5 @@
+{
+  "goal": "Add --dry-run flag to CLI and update docs",
+  "constraints": [{"type": "timeout", "valueMs": 600000}],
+  "projectContext": {"rootDir": ".", "language": "ts", "buildCmd": "npm run build", "testCmd": "npm test -s"}
+}

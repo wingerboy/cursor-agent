@@ -1,0 +1,6 @@
+{
+  "denyShell": ["watch", "tail -f", "npm run dev", "&"],
+  "denyRaw": ["grep", "find", "cat", "ls"],
+  "path": {"denyTraversal": true, "workspaceRoot": "."},
+  "secrets": {"patterns": ["AKIA[0-9A-Z]{16}", "api[_-]?key", "token"]}
+}

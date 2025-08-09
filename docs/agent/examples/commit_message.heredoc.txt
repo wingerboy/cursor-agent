@@ -1,0 +1,7 @@
+$(cat <<'EOF'
+feat(cli): add --dry-run flag and update docs
+
+Why: allow simulating actions without side effects.
+Impact: CLI parser and docs; verified build/tests.
+EOF
+)

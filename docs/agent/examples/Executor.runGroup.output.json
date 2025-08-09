@@ -1,0 +1,7 @@
+{
+  "results": [
+    {"id":"s1","ok": true, "ms": 120, "data": {"matches": 0}},
+    {"id":"s2","ok": true, "ms": 90, "data": ["src/cli.ts","src/util.ts"]},
+    {"id":"s3","ok": true, "ms": 15, "data": ["src/cli.ts","src/util.ts"]}
+  ]
+}

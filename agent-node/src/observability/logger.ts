@@ -1,0 +1,1 @@
+export class Logger { info(e: string, d?: any){ console.log('[info]', e, d??''); } warn(e: string, d?: any){ console.warn('[warn]', e, d??''); } error(e: string, d?: any){ console.error('[error]', e, d??''); } }

@@ -1,0 +1,7 @@
+{
+  "steps": [
+    {"id":"s1","action":"grep","inputs":{"pattern":"--dry-run"}},
+    {"id":"s2","action":"glob","inputs":{"globPattern":"**/*.ts"}},
+    {"id":"s3","action":"ls","inputs":{"path":"src"}}
+  ]
+}

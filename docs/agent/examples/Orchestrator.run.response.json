@@ -1,0 +1,6 @@
+{
+  "status": "success",
+  "summary": "Introduce --dry-run flag; verified build/tests; committed.",
+  "artifacts": [{"type": "file", "path": "src/cli.ts"}],
+  "errors": []
+}

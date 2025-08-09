@@ -1,0 +1,1 @@
+{"ok": false, "diagnostics": "src/cli.ts(42,13): error TS2339: Property 'dryRun' does not exist.", "buildMs": 2200}

@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AgentEventDetailed",
+  "type": "object",
+  "properties": {
+    "ts": {"type": "string", "format": "date-time"},
+    "event": {"type": "string"},
+    "id": {"type": "string"},
+    "action": {"type": "string"},
+    "ok": {"type": "boolean"},
+    "ms": {"type": "number"},
+    "payload": {"type": "object"},
+    "error": {"$ref": "errors.schema.json"}
+  },
+  "required": ["ts","event"]
+}

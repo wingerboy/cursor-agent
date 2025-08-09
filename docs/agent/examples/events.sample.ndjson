@@ -1,0 +1,10 @@
+{"ts":"2025-08-09T10:00:00Z","event":"plan_started"}
+{"ts":"2025-08-09T10:00:00Z","event":"step_started","id":"q1","action":"grep"}
+{"ts":"2025-08-09T10:00:00Z","event":"step_finished","id":"q1","action":"grep","ok":true,"ms":120}
+{"ts":"2025-08-09T10:00:00Z","event":"step_started","id":"r1","action":"read"}
+{"ts":"2025-08-09T10:00:00Z","event":"step_finished","id":"r1","action":"read","ok":true,"ms":35}
+{"ts":"2025-08-09T10:00:01Z","event":"step_started","id":"e1","action":"applyPatch"}
+{"ts":"2025-08-09T10:00:01Z","event":"step_finished","id":"e1","action":"applyPatch","ok":true,"ms":45}
+{"ts":"2025-08-09T10:00:01Z","event":"verification_started"}
+{"ts":"2025-08-09T10:00:05Z","event":"verification_finished","ok":true,"ms":4000}
+{"ts":"2025-08-09T10:00:05Z","event":"commit_created","hash":"abc123"}

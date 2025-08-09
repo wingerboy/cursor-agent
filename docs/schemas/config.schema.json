@@ -1,0 +1,57 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AgentConfig",
+  "type": "object",
+  "properties": {
+    "parallelism": {
+      "type": "object",
+      "properties": {
+        "maxReadOps": {"type": "number"},
+        "maxSearchOps": {"type": "number"}
+      },
+      "required": ["maxReadOps"]
+    },
+    "timeouts": {
+      "type": "object",
+      "properties": {
+        "defaultMs": {"type": "number"},
+        "maxMs": {"type": "number"}
+      },
+      "required": ["defaultMs","maxMs"]
+    },
+    "verification": {
+      "type": "object",
+      "properties": {
+        "runBuild": {"type": "boolean"},
+        "runTests": {"type": "boolean"},
+        "buildCmd": {"type": "string"},
+        "testCmd": {"type": "string"}
+      }
+    },
+    "vcs": {
+      "type": "object",
+      "properties": {
+        "allowPush": {"type": "boolean"},
+        "requireHeredoc": {"type": "boolean"},
+        "branch": {"type": "string"}
+      }
+    },
+    "safety": {
+      "type": "object",
+      "properties": {
+        "denyShell": {"type": "array", "items": {"type": "string"}},
+        "denyRawCommands": {"type": "array", "items": {"type": "string"}},
+        "workspaceRoot": {"type": "string"}
+      }
+    },
+    "output": {
+      "type": "object",
+      "properties": {
+        "statusUpdates": {"type": "boolean"},
+        "summaries": {"type": "boolean"},
+        "codeCitations": {"type": "boolean"}
+      }
+    }
+  },
+  "required": ["parallelism","timeouts"]
+}

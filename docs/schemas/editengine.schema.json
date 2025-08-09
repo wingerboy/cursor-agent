@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ProposedEdit",
+  "type": "object",
+  "properties": {
+    "file": {"type": "string"},
+    "language": {"type": "string", "enum": ["ts","js","py","java","go"]},
+    "selector": {"type": "object"},
+    "operation": {"type": "object"},
+    "preconditions": {"type": "array", "items": {"type": "object"}},
+    "postconditions": {"type": "array", "items": {"type": "object"}}
+  },
+  "required": ["file","language","selector","operation"]
+}

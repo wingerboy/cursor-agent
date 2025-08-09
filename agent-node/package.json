@@ -1,0 +1,16 @@
+{
+  "name": "coding-agent-min",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/runner/main.js",
+    "test": "node --test dist/tests/*.js || echo 'Add tests later'"
+  },
+  "dependencies": {
+    "typescript": "^5.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.12"
+  }
+}

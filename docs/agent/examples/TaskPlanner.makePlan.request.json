@@ -1,0 +1,4 @@
+{
+  "goal": "Add --dry-run flag to CLI and update docs",
+  "projectContext": {"language": "ts"}
+}

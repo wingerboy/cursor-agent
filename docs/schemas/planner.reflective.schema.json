@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ReflectivePlanner",
+  "type": "object",
+  "properties": {
+    "Evidence": {
+      "type": "object",
+      "properties": {
+        "findings": {
+          "type": "array",
+          "items": { "type": "object", "properties": {"path": {"type":"string"}, "line": {"type":"number"}, "snippet": {"type":"string"}, "score": {"type":"number"}}, "required": ["path"] }
+        },
+        "diagnostics": {"type": "string"},
+        "metrics": {"type": "object", "properties": {"timeBudgetMs": {"type":"number"}}}
+      },
+      "required": ["findings"]
+    },
+    "Critique": {
+      "type": "object",
+      "properties": {
+        "coverage": {"type":"object", "properties": {"filesPlanned": {"type":"array", "items": {"type":"string"}}, "filesSuggested": {"type":"array", "items": {"type":"string"}}, "missing": {"type":"array", "items": {"type":"string"}}}, "required": ["filesPlanned","filesSuggested"]},
+        "risk": {"type":"object", "properties": {"score": {"type":"number"}, "reasons": {"type":"array", "items": {"type":"string"}}}, "required": ["score"]},
+        "cost": {"type":"object", "properties": {"estMs": {"type":"number"}, "hotSteps": {"type":"array", "items": {"type":"string"}}}, "required": ["estMs"]},
+        "validity": {"type":"object", "properties": {"ok": {"type":"boolean"}, "issues": {"type":"array", "items": {"type":"string"}}}, "required": ["ok"]},
+        "suggestions": {"type":"array", "items": {"type":"string"}}
+      },
+      "required": ["coverage","risk","cost","validity"]
+    }
+  }
+}

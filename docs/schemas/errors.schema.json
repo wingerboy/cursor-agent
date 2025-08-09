@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AgentError",
+  "type": "object",
+  "properties": {
+    "type": {"type": "string"},
+    "message": {"type": "string"},
+    "tool": {"type": "string"},
+    "inputsHash": {"type": "string"},
+    "attempt": {"type": "number"},
+    "elapsedMs": {"type": "number"}
+  },
+  "required": ["type","message"]
+}
