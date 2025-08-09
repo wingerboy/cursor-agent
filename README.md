@@ -38,23 +38,7 @@ You should see step logs and a final summary like "demo run finished".
 ## Optional integrity audit (local)
 Generate a local SHA-256 index of files for independent verification (optional):
 ```sh
-python3 - << 'PY'
-import os, sys, hashlib, json
-base = 'cursor-agent'
-paths = [os.path.join(base,'docs'), os.path.join(base,'agent-node')]
-os.makedirs(os.path.join(base,'audit'), exist_ok=True)
-with open(os.path.join(base,'audit','index.sha256.ndjson'),'w',encoding='utf-8') as w:
-  for root in paths:
-    for dp,_,fns in os.walk(root):
-      for fn in fns:
-        p = os.path.join(dp, fn)
-        try:
-          h = hashlib.sha256(open(p,'rb').read()).hexdigest()
-          w.write(json.dumps({"path":p,"size":os.path.getsize(p),"sha256":h},ensure_ascii=False)+'\n')
-        except Exception as e:
-          w.write(json.dumps({"path":p,"error":str(e)},ensure_ascii=False)+'\n')
-print('Wrote cursor-agent/audit/index.sha256.ndjson')
-PY
+
 ```
 
 ## Scope and limits
